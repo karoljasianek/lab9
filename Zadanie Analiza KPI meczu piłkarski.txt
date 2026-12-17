@@ -1,0 +1,16 @@
+Zadanie: Analiza KPI meczu piłkarskiego w Power BI
+Cel: opracowanie interaktywnego dashboardu analitycznego
+wspomagającego pracę sztabu szkoleniowego drużyny piłkarskiej.
+
+Na podstawie danych pozyskanych z analizy nagrania meczu należy
+przygotować raport w Power BI uwzględniający zebrane wskaźniki.
+Zakres zadania:
+1. Import i przygotowanie danych.
+2. Obliczenie KPI z wykorzystaniem języka DAX.
+3. Porównanie wyników z wartościami docelowymi ustalonymi samodzielnie.
+4. Wizualizacja dynamiki wskaźników w okienkach czasowych meczu.
+5. Przygotowanie interaktywnego dashboardu.
+6. Sformułowanie wniosków i rekomendacji.
+Rezultat: plik Power BI (.pbix) zawierający dashboard umożliwiający
+ocenę realizacji modelu gry oraz identyfikację obszarów wymagających
+poprawy.
